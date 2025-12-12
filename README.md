@@ -38,8 +38,6 @@ npm install
 # Desarrollo
 npm run start:dev
 
-# Producción
-npm run start:prod
 ```
 
 ## Seed de Datos
